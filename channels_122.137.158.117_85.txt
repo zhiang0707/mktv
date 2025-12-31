@@ -1,5 +1,4 @@
-by cqshushu | 公众号：医工学习日志
-类型：吉林省吉林市酒店 吉林联通 | 节目数量：37
+IPTV,#genre#
 CCTV1-综合,http://122.137.158.117:85/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV2-财经,http://122.137.158.117:85/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV3-综艺,http://122.137.158.117:85/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0
